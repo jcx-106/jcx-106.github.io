@@ -561,11 +561,11 @@
 				<div class="side-group">
 					<div class="side-title">链接</div>
 					<ul class="sl">
-						<li><a href="https://github.com/jcx-106" target="_blank" rel="noopener noreferrer"><span class="fav i-github"></span><span>GitHub</span></a></li>
-						<li><a href="https://www.luogu.com.cn/user/1861224" target="_blank" rel="noopener noreferrer"><span class="fav i-luogu"></span><span>洛谷</span></a></li>
-						<li><a href="https://hydro.ac/user/112022" target="_blank" rel="noopener noreferrer"><span class="fav i-hydro"></span><span>Hydro</span></a></li>
-						<li><a href="https://www.acgo.cn/person/5309632" target="_blank" rel="noopener noreferrer"><span class="fav i-acgo"></span><span>ACGO</span></a></li>
-						<li><a href="https://cppoj.xjstech.cn/user/5" target="_blank" rel="noopener noreferrer"><span class="fav i-cppoj"></span><span>研究OJ</span></a></li>
+						<li><a href="https://github.com/jcx-106" target="_blank" rel="noopener noreferrer"><span class="fav i-github"></span><span>GitHub·jcx-106</span></a></li>
+						<li><a href="https://www.luogu.com.cn/user/1861224" target="_blank" rel="noopener noreferrer"><span class="fav i-luogu"></span><span>洛谷·jcx106</span></a></li>
+						<li><a href="https://hydro.ac/user/112022" target="_blank" rel="noopener noreferrer"><span class="fav i-hydro"></span><span>Hydro·jcx106</span></a></li>
+						<li><a href="https://www.acgo.cn/person/5309632" target="_blank" rel="noopener noreferrer"><span class="fav i-acgo"></span><span>ACGO·jcx106</span></a></li>
+						<li><a href="https://cppoj.xjstech.cn/user/5" target="_blank" rel="noopener noreferrer"><span class="fav i-cppoj"></span><span>研究OJ·jcx106</span></a></li>
 					</ul>
 				</div>
 			</aside>
@@ -574,7 +574,7 @@
 				<section class="hero">
 					<div class="txt">
 						<h1>jcx106</h1>
-						<p class="lead">信竞生，平时在洛谷刷题，偶尔写点小项目。</p>
+						<p class="lead">信竞生，一般周五到周日晚上、周六上午在线</p>
 						<div class="cta">
 							<a class="btn primary" href="https://www.luogu.com.cn/user/1861224" target="_blank" rel="noopener noreferrer">洛谷主页<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
 							<a class="btn" href="https://github.com/jcx-106" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -588,8 +588,7 @@
 						<h2>关于</h2>
 					</div>
 					<div class="about">
-						<p>洛谷 UID 1861224，2025 年 9 月注册，目前等级分 726，通过 189 题。</p>
-						<p>写代码习惯用 C++03。最近在折腾一个离线运行的五子棋神经网络。</p>
+						<p>平时在洛谷刷题，也会写些小项目，又是会使用 Vibe coding 工具</p>
 					</div>
 				</section>
 
@@ -603,7 +602,7 @@
 							<span class="n">1</span>
 							<span class="body">
 								<span class="title">网络结构</span>
-								<span class="sum">15×15 棋盘，450-256-256-225，权重存到 nn.w。</span>
+								<span class="sum">450-256-256-225，对应 15×15 五子棋盘</span>
 							</span>
 							<span class="file">nn.h</span>
 						</li>
@@ -611,7 +610,7 @@
 							<span class="n">2</span>
 							<span class="body">
 								<span class="title">自对弈训练</span>
-								<span class="sum">train 用自对弈下完整局，胜方每步 +lr、负方每步 −lr，每轮还会和随机、贪心、Alpha-beta 2 层、3 层各下若干局做评估。</span>
+								<span class="sum">用自对弈下完整局</span>
 							</span>
 							<span class="file">train.h</span>
 						</li>
@@ -619,7 +618,7 @@
 							<span class="n">3</span>
 							<span class="body">
 								<span class="title">合法性训练</span>
-								<span class="sum">legal 只练“首选别踩已占格”：首选落在已有棋子上时对首选压一下，再在未占格中按概率抽一格，不按胜负更新。</span>
+								<span class="sum">专项训练神经网络输出的合法性</span>
 							</span>
 							<span class="file">legal.h</span>
 						</li>
@@ -627,7 +626,7 @@
 							<span class="n">4</span>
 							<span class="body">
 								<span class="title">评估对手</span>
-								<span class="sum">贪心和 Alpha-beta 2 层、3 层的对手，按活三、冲四等棋型打分，每层取前 8 个候选点搜索。</span>
+								<span class="sum">贪心、Alpha-beta 2层、Alpha-beta 3层</span>
 							</span>
 							<span class="file">foe.h</span>
 						</li>
@@ -635,7 +634,7 @@
 							<span class="n">5</span>
 							<span class="body">
 								<span class="title">终端对弈</span>
-								<span class="sum">人执黑先行，每步输入行和列；网络首选踩到已占格时先压一下，再在未占格里按概率抽一格落子。</span>
+								<span class="sum">人执黑、神经网络执白进行对弈</span>
 							</span>
 							<span class="file">play.cpp</span>
 						</li>
@@ -643,7 +642,7 @@
 							<span class="n">6</span>
 							<span class="body">
 								<span class="title">训练入口</span>
-								<span class="sum">按周期先跑若干轮 legal 再跑若干轮 train，可调学习率和局数；按 Esc 停止，按 + / − 调学习率，每轮记录追加到 nn_log.csv。</span>
+								<span class="sum">按周期先跑若干轮 legal 再跑若干轮 train，按 Esc 停止，按+、-调学习率</span>
 							</span>
 							<span class="file">cycle.cpp</span>
 						</li>
@@ -651,7 +650,7 @@
 							<span class="n">7</span>
 							<span class="body">
 								<span class="title">训练曲线</span>
-								<span class="sum">读 nn_log.csv 画图：首选踩已占格的次数、对四类对手的胜率、自对弈平均步数，含 2～200 轮的滑动平均。</span>
+								<span class="sum">显示各种图表，可选择显示滑动平均曲线</span>
 							</span>
 							<span class="file">board.html</span>
 						</li>
@@ -665,15 +664,15 @@
 					<div class="routes">
 						<a class="route" href="https://github.com/jcx-106" target="_blank" rel="noopener noreferrer">
 							<span class="fav i-github"></span>
-							<span><span class="t">GitHub</span><span class="d">@jcx-106</span></span>
+							<span><span class="t">GitHub</span><span class="d">jcx-106</span></span>
 						</a>
 						<a class="route" href="https://www.luogu.com.cn/user/1861224" target="_blank" rel="noopener noreferrer">
 							<span class="fav i-luogu"></span>
-							<span><span class="t">洛谷</span><span class="d">jcx106 · UID 1861224</span></span>
+							<span><span class="t">洛谷</span><span class="d">jcx106</span></span>
 						</a>
 						<a class="route" href="https://hydro.ac/user/112022" target="_blank" rel="noopener noreferrer">
 							<span class="fav i-hydro"></span>
-							<span><span class="t">Hydro</span><span class="d">jcx106 · UID 112022</span></span>
+							<span><span class="t">Hydro</span><span class="d">jcx106</span></span>
 						</a>
 						<a class="route" href="https://www.acgo.cn/person/5309632" target="_blank" rel="noopener noreferrer">
 							<span class="fav i-acgo"></span>
@@ -685,7 +684,7 @@
 						</a>
 						<a class="route" href="https://github.com/jcx-106/gomoku-nn/archive/refs/heads/main.zip" download>
 							<svg class="dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>
-							<span><span class="t">五子棋神经网络</span><span class="d">直接下载 ZIP · gomoku-nn 仓库</span></span>
+							<span><span class="t">五子棋神经网络</span><span class="d">下载源码的 zip 压缩包</span></span>
 						</a>
 					</div>
 				</section>
