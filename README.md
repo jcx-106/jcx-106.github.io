@@ -10,7 +10,3 @@
   - 窄屏下左侧目录会变成抽屉菜单
 
 页面里“在做的事”介绍的是「五子棋神经网络」项目，内容对应项目里的实际文件：nn.h、train.h、legal.h、foe.h、play.cpp、cycle.cpp、board.html。
-
-## 更新方式
-
-修改 `index.html` 后推送到 `main` 分支，GitHub Pages 会自动重新发布。
