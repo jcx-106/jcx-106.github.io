@@ -1,206 +1,236 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>jcx106</title>
-<meta name="description" content="jcx106 的主页。">
-<style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>jcx106</title>
+		<meta name="description" content="jcx106 的主页。">
+		<style>
+			*{
+				box-sizing:border-box;
+				margin:0;
+				padding:0;
+			}
+			body{
+				font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;
+				font-size:15px;
+				line-height:1.8;
+				color:#222;
+				background:#fff;
+			}
+			.page{
+				max-width:680px;
+				margin:0 auto;
+				padding:0 24px 56px;
+			}
+			a{
+				color:#2a5db0;
+				text-decoration:none;
+			}
+			a:hover{
+				text-decoration:underline;
+			}
+			header{
+				display:flex;
+				align-items:center;
+				justify-content:space-between;
+				padding:22px 0 18px;
+				border-bottom:1px solid #e6e6e6;
+			}
+			header .name{
+				font-size:16px;
+				font-weight:600;
+				color:#222;
+			}
+			header nav a{
+				margin-left:16px;
+				font-size:14px;
+				color:#666;
+			}
+			header nav a:hover{
+				color:#2a5db0;
+				text-decoration:none;
+			}
+			.intro{
+				display:flex;
+				align-items:center;
+				gap:20px;
+				padding:36px 0 30px;
+			}
+			.intro img{
+				width:88px;
+				height:88px;
+				border-radius:50%;
+				border:1px solid #e2e2e2;
+				display:block;
+				flex:none;
+			}
+			.intro h1{
+				font-size:24px;
+				font-weight:600;
+				line-height:1.3;
+			}
+			.intro p{
+				color:#666;
+				font-size:14px;
+				margin-top:4px;
+			}
+			section{
+				padding:26px 0;
+				border-top:1px solid #e6e6e6;
+			}
+			h2{
+				font-size:17px;
+				font-weight:600;
+				margin-bottom:12px;
+			}
+			.item{
+				margin-bottom:22px;
+			}
+			.item:last-child{
+				margin-bottom:0;
+			}
+			.item h3{
+				font-size:15px;
+				font-weight:600;
+			}
+			.item .meta{
+				color:#888;
+				font-size:13px;
+				margin:2px 0 8px;
+			}
+			.item ul{
+				padding-left:20px;
+			}
+			.item li{
+				margin-bottom:4px;
+			}
+			dl.facts{
+				display:grid;
+				grid-template-columns:84px 1fr;
+				row-gap:4px;
+				font-size:14px;
+				margin-top:14px;
+			}
+			dl.facts dt{
+				color:#888;
+			}
+			dl.facts dd{
+				color:#222;
+			}
+			ul.links{
+				list-style:none;
+				font-size:14px;
+			}
+			ul.links li{
+				display:flex;
+				flex-wrap:wrap;
+				align-items:center;
+				padding:5px 0;
+				border-bottom:1px solid #f0f0f0;
+			}
+			ul.links li:last-child{
+				border-bottom:none;
+			}
+			ul.links .site{
+				display:flex;
+				align-items:center;
+				gap:6px;
+				width:110px;
+				color:#888;
+				flex:none;
+			}
+			ul.links .site img{
+				width:16px;
+				height:16px;
+				display:block;
+			}
+			ul.links .handle{
+				color:#222;
+			}
+			footer{
+				padding-top:22px;
+				border-top:1px solid #e6e6e6;
+				color:#999;
+				font-size:13px;
+			}
+			@media (max-width:480px){
+				.intro{
+					gap:16px;
+				}
+				.intro img{
+					width:72px;
+					height:72px;
+				}
+				.intro h1{
+					font-size:21px;
+				}
+				ul.links .site{
+					width:90px;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<div class="page">
 
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
-    font-size: 15px;
-    line-height: 1.8;
-    color: #222;
-    background: #fff;
-  }
+			<header>
+				<span class="name">jcx106</span>
+				<nav>
+					<a href="#about">关于</a>
+					<a href="#work">在做的事</a>
+					<a href="#links">链接</a>
+				</nav>
+			</header>
 
-  .page {
-    max-width: 680px;
-    margin: 0 auto;
-    padding: 0 24px 56px;
-  }
+			<div class="intro">
+				<img src="https://cdn.luogu.com.cn/upload/usericon/1861224.png" alt="jcx106 的头像" width="88" height="88">
+				<div>
+					<h1>jcx106</h1>
+					<p>学生，写 C++（C++03），洛谷 UID 1861224</p>
+				</div>
+			</div>
 
-  a {
-    color: #2a5db0;
-    text-decoration: none;
-  }
-  a:hover { text-decoration: underline; }
+			<section id="about">
+				<h2>关于</h2>
+				<p>平时在洛谷刷题，偶尔写点小项目。写代码习惯用 C++03，工具类的东西也会用 HTML 和 JavaScript 写。</p>
+				<dl class="facts">
+					<dt>洛谷</dt><dd>UID 1861224 · 等级分 726 · 通过 189 题 · 2025 年 9 月注册</dd>
+					<dt>常用语言</dt><dd>C++03</dd>
+					<dt>GitHub</dt><dd><a href="https://github.com/jcx-106" target="_blank" rel="noopener noreferrer">@jcx-106</a></dd>
+				</dl>
+			</section>
 
-  header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 22px 0 18px;
-    border-bottom: 1px solid #e6e6e6;
-  }
-  header .name {
-    font-size: 16px;
-    font-weight: 600;
-    color: #222;
-  }
-  header nav a {
-    margin-left: 16px;
-    font-size: 14px;
-    color: #666;
-  }
-  header nav a:hover { color: #2a5db0; text-decoration: none; }
+			<section id="work">
+				<h2>在做的事</h2>
+				<div class="item">
+					<h3>五子棋神经网络</h3>
+					<div class="meta">C++03 · 离线运行 · 不依赖第三方库</div>
+					<ul>
+						<li>15×15 棋盘，网络结构是 450 → 256（ReLU）→ 225（softmax），输入为黑白双方各自的落子位置。</li>
+						<li>训练分两段：legal 只练首选不踩已占格（踩到时对首选压一下），train 用自对弈下完整局，胜方每步 +lr、负方每步 −lr。</li>
+						<li>评估对手有随机、贪心、Alpha-beta 2 层、Alpha-beta 3 层，黑白各半交替。</li>
+						<li>启动先做梯度自检（解析梯度和数值梯度对比），不通过就不训练；权重存成文本 nn.w，每轮记录追加到 nn_log.csv。</li>
+						<li>训练时按 Esc 停止、按 + / − 调学习率；play.cpp 是终端里的人机对弈，人执黑先行。</li>
+						<li>board.html 读 nn_log.csv 画图：首选踩已占格的次数、对四类对手的胜率、自对弈平均步数，含 2～200 轮的滑动平均。</li>
+					</ul>
+				</div>
+			</section>
 
-  .intro {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-    padding: 36px 0 30px;
-  }
-  .intro img {
-    width: 88px;
-    height: 88px;
-    border-radius: 50%;
-    border: 1px solid #e2e2e2;
-    display: block;
-    flex: none;
-  }
-  .intro h1 {
-    font-size: 24px;
-    font-weight: 600;
-    line-height: 1.3;
-  }
-  .intro p {
-    color: #666;
-    font-size: 14px;
-    margin-top: 4px;
-  }
+			<section id="links">
+				<h2>链接</h2>
+				<ul class="links">
+					<li><span class="site"><img src="https://fecdn.luogu.com.cn/favicon.ico" alt="" width="16" height="16">洛谷</span><a class="handle" href="https://www.luogu.com.cn/user/1861224" target="_blank" rel="noopener noreferrer">jcx106（UID 1861224）</a></li>
+					<li><span class="site">GitHub</span><a class="handle" href="https://github.com/jcx-106" target="_blank" rel="noopener noreferrer">jcx-106</a></li>
+					<li><span class="site">Codeforces</span><a class="handle" href="https://codeforces.com/profile/jcx106" target="_blank" rel="noopener noreferrer">jcx106</a></li>
+					<li><span class="site">Hydro</span><a class="handle" href="https://hydro.ac/user/112022" target="_blank" rel="noopener noreferrer">jcx106</a></li>
+					<li><span class="site">VJudge</span><a class="handle" href="https://vjudge.net/user/jcx106" target="_blank" rel="noopener noreferrer">jcx106</a></li>
+					<li><span class="site">ACGO</span><a class="handle" href="https://www.acgo.cn/person/5309632" target="_blank" rel="noopener noreferrer">jcx106</a></li>
+				</ul>
+			</section>
 
-  section {
-    padding: 26px 0;
-    border-top: 1px solid #e6e6e6;
-  }
-  h2 {
-    font-size: 17px;
-    font-weight: 600;
-    margin-bottom: 12px;
-  }
-  section p + p { margin-top: 10px; }
+			<footer>jcx106</footer>
 
-  .item { margin-bottom: 22px; }
-  .item:last-child { margin-bottom: 0; }
-  .item h3 {
-    font-size: 15px;
-    font-weight: 600;
-  }
-  .item .meta {
-    color: #888;
-    font-size: 13px;
-    margin: 2px 0 8px;
-  }
-  .item ul {
-    padding-left: 20px;
-  }
-  .item li { margin-bottom: 4px; }
-
-  dl.facts {
-    display: grid;
-    grid-template-columns: 84px 1fr;
-    row-gap: 4px;
-    font-size: 14px;
-  }
-  dl.facts dt { color: #888; }
-  dl.facts dd { color: #222; }
-
-  ul.links {
-    list-style: none;
-    font-size: 14px;
-  }
-  ul.links li {
-    display: flex;
-    flex-wrap: wrap;
-    padding: 5px 0;
-    border-bottom: 1px solid #f0f0f0;
-  }
-  ul.links li:last-child { border-bottom: none; }
-  ul.links .site {
-    width: 110px;
-    color: #888;
-    flex: none;
-  }
-  ul.links .handle { color: #222; }
-
-  footer {
-    padding-top: 22px;
-    border-top: 1px solid #e6e6e6;
-    color: #999;
-    font-size: 13px;
-  }
-
-  @media (max-width: 480px) {
-    .intro { gap: 16px; }
-    .intro img { width: 72px; height: 72px; }
-    .intro h1 { font-size: 21px; }
-    ul.links .site { width: 90px; }
-  }
-</style>
-</head>
-<body>
-<div class="page">
-
-  <header>
-    <span class="name">jcx106</span>
-    <nav>
-      <a href="#about">关于</a>
-      <a href="#work">在做的事</a>
-      <a href="#links">链接</a>
-    </nav>
-  </header>
-
-  <div class="intro">
-    <img src="https://cdn.luogu.com.cn/upload/usericon/1861224.png" alt="jcx106 的头像" width="88" height="88">
-    <div>
-      <h1>jcx106</h1>
-      <p>学生，写 C++（C++03），洛谷 UID 1861224</p>
-    </div>
-  </div>
-
-  <section id="about">
-    <h2>关于</h2>
-    <p>平时在洛谷刷题，偶尔写点小项目。写代码习惯用 C++03，工具类的东西也会用 HTML 和 JavaScript 写。</p>
-    <dl class="facts" style="margin-top: 14px;">
-      <dt>洛谷</dt><dd>UID 1861224 · 等级分 726 · 通过 189 题 · 2025 年 9 月注册</dd>
-      <dt>常用语言</dt><dd>C++03</dd>
-      <dt>GitHub</dt><dd><a href="https://github.com/jcx-106" target="_blank" rel="noopener noreferrer">@jcx-106</a></dd>
-    </dl>
-  </section>
-
-  <section id="work">
-    <h2>在做的事</h2>
-    <div class="item">
-      <h3>五子棋神经网络</h3>
-      <div class="meta">C++03 · 离线运行 · 不依赖第三方库</div>
-      <ul>
-        <li>15×15 棋盘，网络结构是 450 → 256（ReLU）→ 225（softmax），输入为黑白双方各自的落子位置。</li>
-        <li>训练分两段：legal 只练首选不踩已占格（踩到时对首选压一下），train 用自对弈下完整局，胜方每步 +lr、负方每步 −lr。</li>
-        <li>评估对手有随机、贪心、Alpha-beta 2 层、Alpha-beta 3 层，黑白各半交替。</li>
-        <li>启动先做梯度自检（解析梯度和数值梯度对比），不通过就不训练；权重存成文本 nn.w，每轮记录追加到 nn_log.csv。</li>
-        <li>训练时按 Esc 停止、按 + / − 调学习率；play.cpp 是终端里的人机对弈，人执黑先行。</li>
-        <li>board.html 读 nn_log.csv 画图：首选踩已占格的次数、对四类对手的胜率、自对弈平均步数，含 2～200 轮的滑动平均。</li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="links">
-    <h2>链接</h2>
-    <ul class="links">
-      <li><span class="site">洛谷</span><a class="handle" href="https://www.luogu.com.cn/user/1861224" target="_blank" rel="noopener noreferrer">jcx106（UID 1861224）</a></li>
-      <li><span class="site">GitHub</span><a class="handle" href="https://github.com/jcx-106" target="_blank" rel="noopener noreferrer">jcx-106</a></li>
-      <li><span class="site">Codeforces</span><a class="handle" href="https://codeforces.com/profile/jcx106" target="_blank" rel="noopener noreferrer">jcx106</a></li>
-      <li><span class="site">Hydro</span><a class="handle" href="https://hydro.ac/user/112022" target="_blank" rel="noopener noreferrer">jcx106</a></li>
-      <li><span class="site">VJudge</span><a class="handle" href="https://vjudge.net/user/jcx106" target="_blank" rel="noopener noreferrer">jcx106</a></li>
-      <li><span class="site">ACGO</span><a class="handle" href="https://www.acgo.cn/person/5309632" target="_blank" rel="noopener noreferrer">jcx106</a></li>
-    </ul>
-  </section>
-
-  <footer>jcx106</footer>
-
-</div>
-</body>
+		</div>
+	</body>
 </html>
