@@ -14,4 +14,4 @@
 
 ## 编译运行
 
-Windows 下用 Dev-C++ 或 MinGW g++ 编译 `cycle.cpp` 和 `play.cpp`（用到 `conio.h`）。先运行 cycle 训练生成 `nn.w`，再运行 play 对弈。权重 `nn.w`、日志 `nn_log.csv` 和曲线图片没有放进仓库。
+编译 `cycle.cpp` 和 `play.cpp`（用到 `conio.h`）。先运行 cycle 训练生成 `nn.w`，再运行 play 对弈。权重 `nn.w`、日志 `nn_log.csv` 和曲线图片没有放进仓库。
